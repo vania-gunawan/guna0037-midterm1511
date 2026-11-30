@@ -27,7 +27,7 @@
     --radius-control: 8px;
 }
 
-@media (perfers-color-scheme:dark) {
+@media (prefers-color-scheme:dark) {
     :root {
     --color-primary: #A9D18E;
     --color-background: #171D17;
@@ -36,8 +36,8 @@
     --color-on-dark: #F7F3ED;
     --color-hero-overlay: rgb(23 29 23 / 90%);
     }  
-    }
 }
+
 /* Grid for the overall page layout */
 body {
     display: grid;
@@ -268,7 +268,7 @@ img {
     margin-top: 16px;
 
     &:hover,
-    &focus-visible {
+    &:focus-visible {
         color: var(--button-text);
         text-decoration: underline;
         text-underline-offset: 4px;
