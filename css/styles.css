@@ -23,6 +23,12 @@
     --space-lg: 32px;
     --space-xl: 40px;
 
+    /*Typography*/
+    --font-size-display: 3.5rem;
+    --font-size-lg: 2rem;
+    --font-size-md: 1.5rem;
+    --font-size-base: 1.125rem;
+
     /* Border Radius */
     --radius-control: 8px;
 }
@@ -43,7 +49,7 @@ body {
     display: grid;
     margin: 0;
     font-family: "Heebo", sans-serif;
-    font-size: 1rem;
+    font-size: var(--font-size-base);
     line-height: 1.875rem;
     color: var(--color-text);
     background-color: var(--color-background);
@@ -82,25 +88,25 @@ h1, h2, h3 {
 }
 
 .main-page {
-    font-size: 3.5rem;
+    font-size: var(--font-size-display);
     line-height: 4.375rem;
     font-weight: 700;
 }
 
 h2 {
-    font-size: 2rem;
+    font-size: var(--font-size-lg);
     line-height: 2.8125rem;
     font-weight: 700;
 }
 
 h3 {
-    font-size: 1.5rem;
+    font-size: var(--font-size-md);
     line-height: 1.875rem;
     font-weight: 600;
 }
 
 p {
-    font-size: 1.125rem;
+    font-size: var(--font-size-base);
     line-height: 1.875rem;
 }
 
@@ -160,7 +166,7 @@ img {
 
 .logo-text {
     font-family: "Sora", sans-serif;
-    font-size: 1.5rem;
+    font-size: var(--font-size-md);
     line-height: 1.875rem;
     font-weight: 600;
     color: var(--color-primary);
@@ -184,7 +190,7 @@ img {
 
 .nav a {
     font-family: "Heebo", sans-serif;
-    font-size: 1.25rem;
+    font-size: var(--font-size-base);
     line-height: 1.75rem;
     font-weight: 500;
     color: var(--color-text);
@@ -263,7 +269,7 @@ img {
     border: 1px solid var(--button-border);
     border-radius: var(--radius-control);
     text-decoration: none;
-    font-size: 1.375rem;
+    font-size: var(--font-size-base);
     font-weight: 700;
     margin-top: 16px;
 
@@ -383,7 +389,7 @@ img {
 .onpage-links {
     display: block;
     text-align: center;
-    font-size: 1.375rem;
+    font-size: var(--font-size-base);
     line-height: 1.875rem;
     color: var(--color-text);
     text-decoration: none;
@@ -575,32 +581,37 @@ footer a:hover, footer a:focus-visible {
 }
 
 .footer-nav h2 {
-    font-size: 1.375rem;
-    line-height: 1.875rem;
+    line-height: 1.25;
     margin: 0;
 }
 
 .footer-nav a {
-    font-size: 1.375rem;
+    font-size: var(--font-size-base);
     line-height: 1.875rem;
 }
 
 .footer-column address {
-    font-size: 1.375rem;
+    font-size: var(--font-size-base);
     line-height: 1.875rem;
+}
+
+.footer-column h2,
+.footer-nav h2 {
+    font-size: var(--font-size-md);
+    font-weight: 600;
 }
 
 /*Collections page*/
 
 .collections-title {
     text-align: center;
-    font-size: 2.25rem;
+    font-size: var(--font-size-lg);
     padding-left: 1.25rem;
 }
 
 .collections-description {
     text-align: center;
-    font-size: 1.375rem;
+    font-size: var(--font-size-base);
     line-height: 1.875rem;
     padding-left: 1.25rem;
 }
@@ -642,7 +653,7 @@ footer a:hover, footer a:focus-visible {
 
 .projects-title {
     text-align: center;
-    font-size: 2.25rem;
+    font-size: var(--font-size-lg);
     padding-left: 1.25rem;
 }
 
@@ -655,7 +666,7 @@ footer a:hover, footer a:focus-visible {
 
 .projects-description {
     text-align: center;
-    font-size: 1.375rem;
+    font-size: var(--font-size-base);
     line-height: 1.875rem;
     padding-left: 1.25rem;
 }
@@ -684,13 +695,13 @@ footer a:hover, footer a:focus-visible {
 /*About Us page*/
 .about-title {
     text-align: center;
-    font-size: 2.25rem;
+    font-size: var(--font-size-lg);
     padding-left: 1.25rem;
 }
 
 .about-description {
     text-align: center;
-    font-size: 1.375rem;
+    font-size: var(--font-size-base);
     line-height: 1.875rem;
     padding-left: 1.25rem;
 }
@@ -718,13 +729,13 @@ footer a:hover, footer a:focus-visible {
 
 .contact-title {
     text-align: center;
-    font-size: 2.25rem;
+    font-size: var(--font-size-lg);
     padding-left: 1.25rem;
 } 
 
 .contact-description {
     text-align: center;
-    font-size: 1.375rem;
+    font-size: var(--font-size-base);
     line-height: 1.875rem;
     padding-left: 1.25rem;
 }
@@ -752,7 +763,7 @@ footer a:hover, footer a:focus-visible {
 
 input, select, textarea, button {
     font-family: "Heebo", sans-serif;
-    font-size: 1.125rem;
+    font-size: var(--font-size-base);
     line-height: 1.75rem;
     padding: 0.75rem;
     border: 1px solid var(--color-text);
