@@ -213,6 +213,29 @@ img {
   text-underline-offset: 4px;
 }
 
+/* Mobile Header*/
+@media (max-width: 899px) {
+    .site-header {
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: var(--space-sm);
+        padding: var(--space-md);
+    }
+
+    .nav {
+        flex: 1;
+        min-width: 0;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 4px 8px;
+    }
+
+    .nav a {
+        font-size: 0.875rem;
+    }
+}
+
 .hero-section {
     display: grid;
     grid-template-areas: 
