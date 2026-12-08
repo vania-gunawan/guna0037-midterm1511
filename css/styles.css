@@ -144,6 +144,7 @@ img {
     padding: var(--space-xs) var(--space-md);
     background-color: var(--color-background);
     color: var(--color-primary);
+    transition: top 200ms ease-out;
 }
 
 .skip-link:focus-visible {
@@ -155,6 +156,13 @@ img {
     align-items: center;
     gap: var(--space-sm);
     text-decoration: none;
+
+    transition: opacity 200ms ease-out;
+}
+
+.logo a:hover,
+.logo a:focus-visible {
+    opacity: 0.8;
 }
 
 .logo img {
@@ -196,7 +204,7 @@ img {
     color: var(--color-text);
     text-decoration: none;
 
-    transition: color 200ms ease-in-out;
+    transition: color 200ms ease-out;
 }
 
 .nav a:hover, .nav a:focus-visible {
@@ -275,7 +283,9 @@ img {
     font-weight: 700;
     margin-top: var(--space-md);
 
-    transition: transform 200ms ease-out;
+    transition: color 200ms ease-out,
+                transform 200ms ease-out;
+
     }
 
     &.primary-button--secondary {
@@ -359,6 +369,13 @@ img {
     color: var(--color-background);
     padding: var(--space-sm) var(--space-lg);
     text-decoration: none;
+
+    transition: opacity 200ms ease-out,
+}
+
+.collection-buttons a:hover,
+.collection-buttons a:focus-visible {
+    opacity: 0.8;
 }
 
 .collections-cta {
@@ -393,7 +410,7 @@ img {
     color: var(--color-text);
     text-decoration: none;
 
-    transition: color 200ms ease-in-out, 
+    transition: color 200ms ease-out, 
     transform 200ms ease-out, 
     box-shadow 200ms ease-out;
 }
@@ -431,7 +448,7 @@ img {
     color: var(--color-background);
     text-decoration: underline;
     text-underline-offset: 3px;
-    transition: color 200ms ease-in-out;
+    transition: color 200ms ease-out;
 }
 
 .highlights-description a:hover,
@@ -577,6 +594,8 @@ footer {
 .footer-nav a {
     color: var(--color-background);
     text-decoration: none;
+
+    transition: color 200ms ease-out;
 }
 
 footer a:hover, footer a:focus-visible {
@@ -642,6 +661,12 @@ footer a:hover, footer a:focus-visible {
     color: var(--color-primary);
     text-decoration: underline;
     text-underline-offset: 3px;
+    transition: color 200ms ease-out;
+}
+
+.collection-description a:hover,
+.collection-description a:focus-visible {
+    color: var(--color-accent);
 }
 
 #flowers,
@@ -659,6 +684,12 @@ footer a:hover, footer a:focus-visible {
     aspect-ratio: 1 / 1;
     object-fit: cover;
     margin-bottom: var(--space-sm);
+}
+
+.arrangement-card .onpage-links:hover,
+.arrangement-card .onpage-links:focus-visible {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgb(0 0 0 / 16%);
 }
 
 #arrangements {
@@ -834,6 +865,18 @@ th, td {
     text-align: left;
     cursor: pointer;
     font-weight: 600;
+
+    transition: color 200ms ease-out;
+}
+
+.faq-section summary:hover,
+.faq-section summary:focus-visible {
+    color: var(--color-primary);
+}
+
+.faq-section summary:focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 4px;
 }
 
 .faq-section details p {
@@ -854,6 +897,8 @@ th, td {
     /*Disable hover and focus-visible effects for flower cards and primary buttons*/
         .flower-card .onpage-links:hover,
         .flower-card .onpage-links:focus-visible,
+        .arrangement-card .onpage-links:hover,
+        .arrangement-card .onpage-links:focus-visible,
         .primary-button:hover,
         .primary-button:focus-visible {
             transform: none !important;
