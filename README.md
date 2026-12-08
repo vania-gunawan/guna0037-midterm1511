@@ -13,3 +13,5 @@ Both the contact form and newsletter sign-up form use the POST method to submit 
 **Validation**
 Every HMTL and CSS has been checked using W3C validator, and no errorr or warnings are found. 
 
+**Keyboard Accessibility Testing**
+I tested all five pages using keyboard-only navigation. I used Tab and Shift + Tab to navigate between interactive elements and Enter or Space to activate links and buttons. I also checked that the skip link becomes visible when focused, focus indicators are visible, and the navigation order is logical. All tested interactive elements were accessible using the keyboard.
