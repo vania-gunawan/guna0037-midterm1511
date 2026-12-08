@@ -346,7 +346,7 @@ img {
 
 .primary-button--secondary {
     --button-bg:var(--color-primary);
-    --button-text:var(--color-on-dark);
+    --button-text:var(--color-text);
     --button-border:var(--color-primary);
 }
 
@@ -414,7 +414,7 @@ img {
 }
 
 .collection-buttons a {
-     display: inline-flex;
+    display: inline-flex;
     align-items: center;
     justify-content: center;
     flex: 1;

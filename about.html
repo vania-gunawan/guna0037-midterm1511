@@ -46,52 +46,74 @@
         </section>
     
     </main>
-    <!--Footer Section-->
-     <footer>
-        <div class="footer-row">
+    
+    <!-- Footer Section -->
+<footer>
+    <div class="footer-row">
 
-            <div class="footer-column">
-                <img class="footer-logo"
-                 src="images/BB-logo-white.png"
-                 alt="Bellis Blossom logo" width="2000" height="2000">
+        <!-- Contact Information -->
+        <section class="footer-column" aria-label="Contact information">
+            <picture>
+                <source
+                    srcset="images/BB-logo-black-nobg.png"
+                    media="(prefers-color-scheme: dark)">
+                <img
+                    class="footer-logo"
+                    src="images/BB-logo-white.png"
+                    alt="Bellis Blossom logo"
+                    width="2000"
+                    height="2000">
+            </picture>
 
-                <h2>Address:</h2>
-                <address>Nepean, Ottawa</address>  
+            <p><strong>Address:</strong></p>
+            <address>Nepean, Ottawa</address>
 
-                <h2>Contact Us:</h2>
-            <p>(613)123-4567</p>
-        </div>
-        
-            <div class="footer-column">
-                <div class="footer-links">
-                    <nav class="footer-nav" aria-label="Collections">
-                    <h2>Collections</h2>
+            <p><strong>Contact Us:</strong></p>
+            <p>(613) 123-4567</p>
+        </section>
+
+        <!-- Quick Links -->
+        <section class="footer-column" aria-label="Quick Links">
+            <div class="footer-links">
+
+                <nav class="footer-nav" aria-label="Collections">
+                    <p><strong>Collections</strong></p>
                     <a href="collections.html#flowers">Flowers</a>
                     <a href="collections.html#arrangements">Arrangements</a>
                 </nav>
 
                 <nav class="footer-nav" aria-label="Projects">
-                    <h2>Projects</h2>
+                    <p><strong>Projects</strong></p>
                     <a href="projects.html#indoor">Indoor</a>
                     <a href="projects.html#outdoor">Outdoor</a>
                 </nav>
+
             </div>
+        </section>
 
-            <p>&copy; 2026 Bellis Blossom. All rights reserved.</p>
-        </div>
+        <!-- Newsletter -->
+        <section class="footer-column" aria-label="Newsletter">
+            <p><strong>Newsletter</strong></p>
+            <p>Stay connected with us!</p>
 
-        <div class="footer-column">
-            <h2>Stay connected with us!</h2>
-
-            <form>
+            <form method="post">
                 <label for="email">Email address</label>
-                <input type="email" id="email" name="email" autocomplete="email" required>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    autocomplete="email"
+                    required>
                 <button class="primary-button" type="submit">Sign up</button>
             </form>
-        </div>
+        </section>
 
-        </div>
-    </footer>  
+    </div>
+
+    <p class="footer-copyright">
+        &copy; 2026 Bellis Blossom. All rights reserved.
+    </p>
+</footer>  
      
 </body>
 </html>    
