@@ -195,6 +195,8 @@ img {
     font-weight: 500;
     color: var(--color-text);
     text-decoration: none;
+
+    transition: color 200ms ease-in-out;
 }
 
 .nav a:hover, .nav a:focus-visible {
@@ -273,11 +275,7 @@ img {
     font-weight: 700;
     margin-top: var(--space-md);
 
-    &:hover,
-    &:focus-visible {
-        color: var(--button-text);
-        text-decoration: underline;
-        text-underline-offset: 4px;
+    transition: transform 200ms ease-out;
     }
 
     &.primary-button--secondary {
@@ -297,6 +295,7 @@ img {
   color: var(--button-text);
   text-decoration: underline;
   text-underline-offset: 4px;
+  transform: translateY(-1px);
 }
 
 .collection-section {
@@ -393,12 +392,22 @@ img {
     line-height: 1.875rem;
     color: var(--color-text);
     text-decoration: none;
+
+    transition: color 200ms ease-in-out, 
+    transform 200ms ease-out, 
+    box-shadow 200ms ease-out;
 }
 
 .onpage-links:hover, .onpage-links:focus-visible {
   color: var(--color-primary);
   text-decoration: underline;
   text-underline-offset: 4px;
+}
+
+.flower-card .onpage-links:hover,
+.flower-card .onpage-links:focus-visible {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgb(0 0 0 / 16%);
 }
 
 .wedding-highlights-section {
@@ -422,9 +431,11 @@ img {
     color: var(--color-background);
     text-decoration: underline;
     text-underline-offset: 3px;
+    transition: color 200ms ease-in-out;
 }
 
-.highlights-description a:hover {
+.highlights-description a:hover,
+.highlights-description a:focus-visible {
     color: var(--color-accent);
 }
 
@@ -786,16 +797,6 @@ th, td {
     padding: var(--space-xs);
 }
 
-@media (prefers-reduced-motion: reduce) {
-    *,
-    *::before,
-    *::after {
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
-        scroll-behavior: auto !important;
-    }
-}
 .map-section {
     display: flex;
     flex-direction: column;
@@ -839,4 +840,15 @@ th, td {
     text-align: left;
     margin-top: 1rem;
     line-height: 1.6;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
 }
