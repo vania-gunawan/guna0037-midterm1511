@@ -14,6 +14,7 @@
     --color-accent: #EBCB70;
     --color-on-dark: #F7F3ED;
     --color-button-text:#030303;
+    --color-highlight-bg:#1D4D0E; 
     --color-hero-overlay: rgb(247 243 237 / 85%);
 
     /* Spacing */
@@ -40,6 +41,7 @@
     --color-text: #F7F3ED;
     --color-accent: #EBCB70;
     --color-on-dark: #F7F3ED;
+    --color-highlight-bg: #263B27;
     --color-hero-overlay: rgb(23 29 23 / 90%);
     }  
 }
@@ -417,7 +419,7 @@ img {
     flex: 1;
     min-height: 44px;
     white-space: nowrap;
-    
+
     background-color: var(--color-text);
     color: var(--color-background);
     padding: var(--space-sm) var(--space-lg);
@@ -481,7 +483,7 @@ img {
 }
 
 .wedding-highlights-section {
-    background-color: var(--color-primary);
+    background-color: var(--color-highlight-bg);
     color: var(--color-on-dark);
     text-align: center;
     padding: var(--space-xl) 0;
