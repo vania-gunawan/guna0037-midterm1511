@@ -851,4 +851,11 @@ th, td {
         transition-duration: 0.01ms !important;
         scroll-behavior: auto !important;
     }
+    /*Disable hover and focus-visible effects for flower cards and primary buttons*/
+        .flower-card .onpage-links:hover,
+        .flower-card .onpage-links:focus-visible,
+        .primary-button:hover,
+        .primary-button:focus-visible {
+            transform: none !important;
+    }
 }
