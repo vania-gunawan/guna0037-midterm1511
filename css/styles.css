@@ -293,7 +293,6 @@ img {
         --button-text: var(--color-on-dark);
         --button-border: var(--color-primary); 
     }
-}
 
 .primary-button--secondary {
     --button-bg:var(--color-primary);
@@ -370,7 +369,7 @@ img {
     padding: var(--space-sm) var(--space-lg);
     text-decoration: none;
 
-    transition: opacity 200ms ease-out,
+    transition: opacity 200ms ease-out;
 }
 
 .collection-buttons a:hover,
