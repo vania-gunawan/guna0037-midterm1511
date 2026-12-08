@@ -121,7 +121,7 @@ img {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 0px 3.75rem;
+    padding: 0px var(--space-xl);
 }
 
 .visually-hidden {
@@ -141,7 +141,7 @@ img {
     top: -100px;
     left: 10px;
     z-index: 100;
-    padding: 0.5rem 1rem;
+    padding: var(--space-xs) var(--space-md);
     background-color: var(--color-background);
     color: var(--color-primary);
 }
@@ -184,7 +184,7 @@ img {
 @media (min-width: 900px) {
     .nav {
         flex-wrap: nowrap;
-        gap: 24px;
+        gap: var(--space-md);
     }
 }
 
@@ -223,7 +223,7 @@ img {
     grid-area: content;
     width: 100%;
     height: auto;
-    padding: 2rem 1.25rem;
+    padding: var(--space-lg) var(--space-md);
     margin-right: 0;
     background-color: var(--color-hero-overlay);
     text-align: center;
@@ -247,9 +247,9 @@ img {
     grid-area: hero;
     width: 491px;
     height: 567px;
-    padding: 2.5rem;
+    padding: var(--space-xl);
     background-color: var(--color-hero-overlay);
-    margin-right: 60px;
+    margin-right: var(--space-xl);
     text-align: center;
     align-self: center;
     justify-self: right;
@@ -265,13 +265,13 @@ img {
     display: inline-block;
     background-color: var(--button-bg);
     color: var(--button-text);
-    padding: 0.75rem 1.5rem;
+    padding: var(--space-sm) var(--space-md);
     border: 1px solid var(--button-border);
     border-radius: var(--radius-control);
     text-decoration: none;
     font-size: var(--font-size-base);
     font-weight: 700;
-    margin-top: 16px;
+    margin-top: var(--space-md);
 
     &:hover,
     &:focus-visible {
@@ -305,13 +305,13 @@ img {
     max-width: 79.875rem;
     width: 100%;
     margin: 0 auto;
-    padding: 3rem 1.25rem 3.75rem;
+    padding: var(--space-xl) var(--space-md);
 }
 
 @media (min-width: 900px) {
     .collection-section {
         grid-template-columns: repeat(2, 1fr);
-        padding: 3rem 0 3.75rem;
+        padding: var(--space-xl) 0;
     }
 }
 
@@ -320,7 +320,7 @@ img {
 }
 
 .collection-section h2 {
-    margin: 0 0 24px;
+    margin: 0 0 var(--space-md);
 }
 
 /* Grid to arrange flower cards into columns */
@@ -328,7 +328,7 @@ img {
     display: grid;
     grid-template-columns: 1fr;
     grid-column: 1;
-    gap: var(--space-xl) 70px;
+    gap: var(--space-xl);
     list-style: none;
     padding: 0;
     margin: 0;
@@ -358,7 +358,7 @@ img {
 .collection-buttons a {
     background-color: var(--color-text);
     color: var(--color-background);
-    padding: 0.75rem 2rem;
+    padding: var(--space-sm) var(--space-lg);
     text-decoration: none;
 }
 
@@ -409,7 +409,7 @@ img {
 }
 
 .wedding-highlights-section .primary-button {
-    margin-top: var(--space-sm);
+    margin-top: 0;
 }
 
 .highlights-description {
@@ -441,7 +441,7 @@ img {
 }
 
 .wedding-highlights-section h2 {
-    margin: var(--space-lg) 0 var(--space-sm);
+    margin: var(--space-xl) 0 var(--space-xs);
 }
 
 #highlights {
@@ -449,13 +449,13 @@ img {
 }
 
 .client-testimonial {
-    padding: 2.5rem 4.75rem;
+    padding: var(--space-xl);
     background-color: var(--color-background);
 }
 
 @media (min-width: 900px) {
     .client-testimonial {
-        padding: 5rem 3.75rem;
+        padding: var(--space-xl);
     }
 }
 
@@ -469,7 +469,7 @@ img {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 30px;
+    gap: var(--space-lg);
 }
 
 @media (min-width: 900px) {
@@ -477,7 +477,7 @@ img {
         flex-direction: row;
         align-items: center;
         justify-content: center;
-        gap: 60px;
+        gap: var(--space-xl);
     }
 }
 
@@ -511,13 +511,13 @@ footer {
     grid-area: footer;
     background-color: var(--color-text);
     color: var(--color-background);
-    padding: 1.875rem 1.25rem;
+    padding: var(--space-lg) var(--space-md);
 }
 
 .footer-row {
     display: flex;
     align-items: flex-start;
-    gap: 30px;
+    gap: var(--space-lg);
     flex-direction: column;
 }
 
@@ -528,7 +528,7 @@ footer {
 /*Footer Desktop*/
 @media (min-width: 900px) {
     footer {
-        padding: 3.75rem;
+        padding: var(--space-xl);
     }
 
     .footer-row {
@@ -554,7 +554,7 @@ footer {
 }
 
 .footer-column input {
-    padding: 0.75rem;
+    padding: var(--space-sm);
 }
 
 .footer-nav {
@@ -581,7 +581,7 @@ footer a:hover, footer a:focus-visible {
 
 .footer-links {
     display: flex;
-    gap: 60px;
+    gap: var(--space-xl);
 }
 
 .footer-nav a {
@@ -602,25 +602,29 @@ footer a:hover, footer a:focus-visible {
     margin: 0 0 var(--space-sm)
 }
 
+.footer-copyright {
+    text-align: center;
+}
+
 /*Collections page*/
 
 .collections-title {
     text-align: center;
     font-size: var(--font-size-lg);
-    padding-left: 1.25rem;
+    padding-left: var(--space-md);
 }
 
 .collections-description {
     text-align: center;
     font-size: var(--font-size-base);
     line-height: 1.875rem;
-    padding-left: 1.25rem;
+    padding-left: var(--space-md);
 }
 
 .collection-description {
     grid-column: 1 / -1;
     text-align: left;
-    margin: 0 0 24px;
+    margin: 0 0 var(--space-md);
 }
 
 .collection-description a {
@@ -631,8 +635,8 @@ footer a:hover, footer a:focus-visible {
 
 #flowers,
 #arrangements {
-    padding-left: 1.25rem;
-    padding-right: 1.25rem;
+    padding-left: var(--space-md);
+    padding-right: var(--space-md);
 }
 
 .arrangement-card {
@@ -647,7 +651,7 @@ footer a:hover, footer a:focus-visible {
 }
 
 #arrangements {
-    padding-bottom: 3.125rem;
+    padding-bottom: var(--space-xl);
 }
 
 /*Projects page*/
@@ -655,21 +659,21 @@ footer a:hover, footer a:focus-visible {
 .projects-title {
     text-align: center;
     font-size: var(--font-size-lg);
-    padding-left: 1.25rem;
+    padding-inline: var(--space-md);
 }
 
 .indoor,
 .outdoor {
-    padding-left: 1.25rem;
-    padding-right: 1.25rem;
-    
+    padding-left: var(--space-md);
+    padding-right: var(--space-md);
+
 }
 
 .projects-description {
     text-align: center;
     font-size: var(--font-size-base);
     line-height: 1.875rem;
-    padding-left: 1.25rem;
+    padding-inline: var(--space-md);
 }
 
 .projects-grid {
@@ -690,21 +694,21 @@ footer a:hover, footer a:focus-visible {
 }
 
 .outdoor {
-    padding-bottom: 5rem;
+    padding-bottom: var(--space-xl);
 }
 
 /*About Us page*/
 .about-title {
     text-align: center;
     font-size: var(--font-size-lg);
-    padding-left: 1.25rem;
+    padding-inline: var(--space-md);
 }
 
 .about-description {
     text-align: center;
     font-size: var(--font-size-base);
     line-height: 1.875rem;
-    padding-left: 1.25rem;
+    padding-inline: var(--space-md);
 }
 
 .about-image {
@@ -717,28 +721,28 @@ footer a:hover, footer a:focus-visible {
 }
 
 .story {
-    padding-left: 1.25rem;
-    padding-right: 1.25rem;
+    padding-left: var(--space-md);
+    padding-right: var(--space-md);
 }
 
 /*Contact page*/
 .contact-section {
     max-width: 62.5rem;
     margin: var(--space-xl) auto;
-    padding: 1.25rem;
+    padding: var(--space-md);
 }
 
 .contact-title {
     text-align: center;
     font-size: var(--font-size-lg);
-    padding-left: 1.25rem;
-} 
+    padding-inline: var(--space-md);
+}
 
 .contact-description {
     text-align: center;
     font-size: var(--font-size-base);
     line-height: 1.875rem;
-    padding-left: 1.25rem;
+    padding-inline: var(--space-md);
 }
 
 .contact-grid {
@@ -754,7 +758,7 @@ footer a:hover, footer a:focus-visible {
     .contact-grid {
         grid-template-columns: repeat(2, 1fr);
     }
-}   
+}
 
 .form-group {
     display: flex;
@@ -766,7 +770,7 @@ input, select, textarea, button {
     font-family: "Heebo", sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.75rem;
-    padding: 0.75rem;
+    padding: var(--space-sm);
     border: 1px solid var(--color-text);
     border-radius: var(--radius-control);
 }
@@ -779,7 +783,7 @@ table {
 th, td {
     border: 1px solid var(--color-text);
     text-align: center;
-    padding: 0.125rem;
+    padding: var(--space-xs);
 }
 
 @media (prefers-reduced-motion: reduce) {

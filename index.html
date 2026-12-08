@@ -42,11 +42,11 @@
     <a href="#main" class="skip-link visually-hidden">
         Skip to main content
     </a>
-
+    <!--Header-->
     <header class="site-header">
         <div class="logo">
             <a href="index.html">
-            <img src="images/BB-logo-trans.png" alt="Bellis Blossom Logo with Colour" width="2000"
+            <img src="images/BB-logo-trans.png" alt="Bellis Blossom Logo" width="2000"
             height="2000">
             <span class="logo-text">Bellis Blossom</span>
             </a>
@@ -61,6 +61,7 @@
         </nav>     
     </header>
 
+    <!--Hero Section-->
     <main id="main">
         <section class="hero-section">
              <img class="hero-image" src="images/hero.webp" alt="Bride holding a wedding flower bouquet" width="2580" height="1720">
@@ -132,60 +133,63 @@
         <section class="client-testimonial"> 
             <h2 id="testimonials">Client Testimonials</h2>
               <div class="testimonial-content">
-                <img class="testimonial-image" src="images/testimonial.webp" alt="Wedding couple" width="630" height="788">
+                <img class="testimonial-image" src="images/testimonial.webp" alt="Bride holding a flower bouquet" width="630" height="788">
             <blockquote>
                 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam porta efficitur justo quis volutpat. Integer vitae maximus eros, et pretium metus.</p>
             </blockquote>
-            <!--Carousel indicators-->
             </div>
         </section>
     </main>
 
+    <!--Footer Section-->
      <footer>
         <div class="footer-row">
 
-            <div class="footer-column">
+            <section class="footer-column" aria-label="Contact information">
                 <img class="footer-logo"
                  src="images/BB-logo-white.png"
                  alt="Bellis Blossom logo" width="2000" height="2000">
 
-                <h2>Address:</h2>
+                <p><strong>Address:</strong></p>
                 <address>Nepean, Ottawa</address>  
 
-                <h2>Contact Us:</h2>
-            <p>(613)123-4567</p>
-        </div>
+                <p><strong>Contact Us:</strong></p>
+                <p>(613)123-4567</p>
+            </section>
         
-            <div class="footer-column">
+            <section class="footer-column" aria-label="Quick Links">
                 <div class="footer-links">
+
                     <nav class="footer-nav" aria-label="Collections">
-                    <h2>Collections</h2>
+                    <p><strong>Collections</strong></p>
                     <a href="collections.html#flowers">Flowers</a>
                     <a href="collections.html#arrangements">Arrangements</a>
                 </nav>
 
                 <nav class="footer-nav" aria-label="Projects">
-                    <h2>Projects</h2>
+                    <p><strong>Projects</strong></p>
                     <a href="projects.html#indoor">Indoor</a>
                     <a href="projects.html#outdoor">Outdoor</a>
                 </nav>
             </div>
+        </section>
 
-            <p>&copy; 2026 Bellis Blossom. All rights reserved.</p>
-        </div>
+        <section class="footer-column" aria-label="Newsletter">
+            <p><strong>Newsletter</strong></p>
+            <p>Stay connected with us!</p>
 
-        <div class="footer-column">
-            <h2>Stay connected with us!</h2>
-
-            <form>
+            <form method="post">
                 <label for="email">Email address</label>
                 <input type="email" id="email" name="email" autocomplete="email" required>
                 <button class="primary-button" type="submit">Sign up</button>
             </form>
-        </div>
+        </section>
 
-        </div>
+    </div>
+        <p class="footer-copyright">
+            &copy; 2026 Bellis Blossom. All rights reserved.
+        </p>
     </footer>  
-    
+
 </body>
 </html>    
