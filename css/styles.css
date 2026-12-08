@@ -483,17 +483,17 @@ img {
   text-underline-offset: 4px;
 }
 
-.flower-card .onpage-links:hover,
-.flower-card .onpage-links:focus-visible {
-    transform: translateY(-4px);
-    box-shadow: 0 8px 18px rgb(0 0 0 / 16%);
-}
-
 .wedding-highlights-section {
     background-color: var(--color-highlight-bg);
     color: var(--color-on-dark);
     text-align: center;
     padding: var(--space-xl) 0;
+}
+
+video {
+    max-width: 100%;
+    height: auto;
+    display: block;
 }
 
 .wedding-highlights-section .primary-button {
@@ -748,12 +748,6 @@ footer a:hover, footer a:focus-visible {
     margin-bottom: var(--space-sm);
 }
 
-.arrangement-card .onpage-links:hover,
-.arrangement-card .onpage-links:focus-visible {
-    transform: translateY(-4px);
-    box-shadow: 0 8px 18px rgb(0 0 0 / 16%);
-}
-
 #arrangements {
     padding-bottom: var(--space-xl);
 }
@@ -957,10 +951,6 @@ th, td {
         scroll-behavior: auto !important;
     }
     /*Disable hover and focus-visible effects for flower cards and primary buttons*/
-        .flower-card .onpage-links:hover,
-        .flower-card .onpage-links:focus-visible,
-        .arrangement-card .onpage-links:hover,
-        .arrangement-card .onpage-links:focus-visible,
         .primary-button:hover,
         .primary-button:focus-visible {
             transform: none !important;
