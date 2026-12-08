@@ -346,8 +346,14 @@ img {
 
 .primary-button--secondary {
     --button-bg:var(--color-primary);
-    --button-text:var(--color-text);
+    --button-text:var(--color-on-dark);
     --button-border:var(--color-primary);
+}
+
+@media (prefers-color-scheme: dark) {
+    .primary-button--secondary {
+        --button-text: var(--color-text);
+    }
 }
 
 .primary-button:hover, .primary-button:focus-visible {
