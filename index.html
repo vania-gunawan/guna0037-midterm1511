@@ -39,8 +39,7 @@
 </head>
 
 <body>
-    <a href="#main" class="skip-link visually-hidden">
-        Skip to main content
+    <a href="#main" class="skip-link">Skip to main content</a>
     </a>
     <!--Header-->
     <header class="site-header">
@@ -75,7 +74,7 @@
 
         <!--Collection Section-->
          <section class="collection-section">
-            <h2 id="collections">Explore our Collections</h2>
+            <h2 id="collections" class="collections-heading">Explore our Collections</h2>
 
                 <p class="collection-description">
                     Discover our <a href="collections.html">beautiful wedding flower collections</a></p>
@@ -121,11 +120,17 @@
             <div class="video-container">
                 <video controls>
                     <source src="video/flower-wedding.mp4" type="video/mp4">
+                    <track
+                        src="video/flower-wedding-en.vtt"
+                        kind="captions"
+                        srclang="en"
+                        label="English"
+                        default>
                     Your browser does not support the video tag.
                 </video>
             </div>
 
-        <h2 id="highlights">Wedding Highlights</h2>
+        <h2 id="highlights" class="highlights-heading">Wedding Highlights</h2>
             <p class="highlights-description">See how we bring wedding visions to life through our <a href="projects.html">previous wedding floral projects</a>.</p>
         <a class="primary-button" href="contact.html">Book a Consultation</a>
    
@@ -133,7 +138,7 @@
 
         <!--Client Testimonials Section-->
         <section class="client-testimonial"> 
-            <h2 id="testimonials">Client Testimonials</h2>
+            <h2 id="testimonials" class="testimonials-heading">Client Testimonials</h2>
               <div class="testimonial-content">
                 <img class="testimonial-image" src="images/testimonial.webp" alt="Bride holding a flower bouquet" width="630" height="788">
             <blockquote>
