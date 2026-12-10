@@ -342,7 +342,7 @@ img {
 
 .primary-button--secondary {
     --button-bg:var(--color-primary);
-    --button-text:var(--color-text);
+    --button-text:var(--color-button-text);
     --button-border:var(--color-primary);
 }
 
