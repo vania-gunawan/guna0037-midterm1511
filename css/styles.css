@@ -46,6 +46,7 @@
     --color-accent: #EBCB70;
     --color-on-dark: #F7F3ED;
     --color-button-text: #030303;
+    --color-button-secondary-text: #030303;
     --color-highlight-bg: #263B27;
     --color-hero-overlay: rgb(23 29 23 / 90%);
     }  
@@ -342,7 +343,7 @@ img {
 
 .primary-button--secondary {
     --button-bg:var(--color-primary);
-    --button-text:var(--color-button-text);
+    --button-text:var(--color-button-secondary-text);
     --button-border:var(--color-primary);
 }
 
