@@ -342,7 +342,7 @@ img {
 
 .primary-button--secondary {
     --button-bg:var(--color-primary);
-    --button-text:var(--color-button-secondary-text);
+    --button-text:var(--color-text);
     --button-border:var(--color-primary);
 }
 
@@ -510,7 +510,7 @@ video {
 
 @media (prefers-color-scheme: dark) {
     .highlights-description a {
-        color: var(--color-button-secondary-text);
+        color: var(--color-accent);
     }
 }
 
@@ -724,7 +724,7 @@ footer a:hover, footer a:focus-visible {
 
 @media (prefers-color-scheme: dark) {
     .collections-description a {
-        color: var(--color-button-secondary-text);
+        color: var(--color-accent);
     }
 }
 
