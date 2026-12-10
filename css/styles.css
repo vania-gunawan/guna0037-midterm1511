@@ -339,19 +339,18 @@ img {
     transition: color var(--transition-duration) ease-out,
                 transform var(--transition-duration) ease-out;
 
+    &:hover, &:focus-visible {
+        color: var(--button-text);
+        text-decoration: underline;
+        text-underline-offset: 4px;
+        transform: translateY(-1px);
     }
+}
 
 .primary-button--secondary {
     --button-bg:var(--color-primary);
     --button-text:var(--color-button-secondary-text);
     --button-border:var(--color-primary);
-}
-
-.primary-button:hover, .primary-button:focus-visible {
-  color: var(--button-text);
-  text-decoration: underline;
-  text-underline-offset: 4px;
-  transform: translateY(-1px);
 }
 
 .collections-section {
