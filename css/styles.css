@@ -116,6 +116,7 @@ p {
     font-size: var(--font-size-base);
     line-height: 1.875rem;
     max-width: 65ch;
+    margin-inline: auto;
 }
 
 img {
@@ -188,7 +189,7 @@ img {
     grid-template-columns: repeat(2, max-content);
     justify-content: center;
     flex: 1;
-    min-width: 0;k
+    min-width: 0;
     gap: var(--space-xs);
     flex-basis: 100%;
 }
@@ -699,24 +700,18 @@ footer a:hover, footer a:focus-visible {
     text-align: center;
     font-size: var(--font-size-base);
     line-height: 1.875rem;
-    padding-left: var(--space-md);
+    margin: 0 auto var(--space-md);
 }
 
-.collection-description {
-    grid-column: 1 / -1;
-    text-align: left;
-    margin: 0 0 var(--space-md);
-}
-
-.collection-description a {
+.collections-description a {
     color: var(--color-primary);
     text-decoration: underline;
     text-underline-offset: 3px;
     transition: color var(--transition-duration) ease-out;
 }
 
-.collection-description a:hover,
-.collection-description a:focus-visible {
+.collections-description a:hover,
+.collections-description a:focus-visible {
     color: var(--color-primary);
     text-decoration-thickness: 2px;
 }
@@ -937,6 +932,18 @@ th, td {
     margin-top: 1rem;
     line-height: 1.6;
 }
+
+.thank-you-section {
+    text-align: center;
+    padding: var(--space-xl) var(--space-md);
+    min-height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: var(--space-md);
+}
+
 
 @media (prefers-reduced-motion: reduce) {
     *,
