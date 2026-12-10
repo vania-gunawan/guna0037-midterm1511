@@ -353,7 +353,7 @@ img {
   transform: translateY(-1px);
 }
 
-.collection-section {
+.collections-section {
     display:grid;
     grid-template-columns: 1fr;
     max-width: 79.875rem;
@@ -363,7 +363,7 @@ img {
 }
 
 @media (min-width: 900px) {
-    .collection-section {
+    .collections-section {
         grid-template-columns: repeat(2, 1fr);
         padding: var(--space-xl) 0;
     }
@@ -373,7 +373,7 @@ img {
     grid-column: 1;
 }
 
-.collection-section h2 {
+.collections-section h2 {
     margin: 0 0 var(--space-md);
 }
 
@@ -395,7 +395,7 @@ img {
     }
 }
 
-.collection-buttons {
+.collections-buttons {
     grid-column: 1;
     display: flex;
     justify-content: center;
@@ -404,12 +404,12 @@ img {
 }
 
 @media (min-width:900px) {
-    .collection-buttons {
+    .collections-buttons {
         grid-column: 1 / span 2;
     }
 }
 
-.collection-buttons a {
+.collections-buttons a {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -425,8 +425,8 @@ img {
     transition: opacity var(--transition-duration) ease-out;
 }
 
-.collection-buttons a:hover,
-.collection-buttons a:focus-visible {
+.collections-buttons a:hover,
+.collections-buttons a:focus-visible {
     opacity: 0.8;
 }
 
@@ -506,6 +506,12 @@ video {
 .highlights-description a:hover,
 .highlights-description a:focus-visible {
     color: var(--color-accent);
+}
+
+@media (prefers-color-scheme: dark) {
+    .highlights-description a {
+        color: var(--color-button-secondary-text);
+    }
 }
 
 .video-container {
@@ -714,6 +720,12 @@ footer a:hover, footer a:focus-visible {
 .collections-description a:focus-visible {
     color: var(--color-primary);
     text-decoration-thickness: 2px;
+}
+
+@media (prefers-color-scheme: dark) {
+    .collections-description a {
+        color: var(--color-button-secondary-text);
+    }
 }
 
 .flowers-section,
