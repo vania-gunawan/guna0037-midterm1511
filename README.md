@@ -61,5 +61,9 @@ The goal of the website is to encourage visitors to explore the flower collectio
 
 **Peer Feedback** I added the feedback into the Screenshot folder
 
-Onosetale suggested reducing the card size to make the layout feel more balanced. I initially designed the cards to be relatively large to showcase the floral arrangements clearly. In response to this feedback, I added more spacing around the cards so they no longer fill the available screen width, creating a more balanced layout while keeping the images visible.
+1. Onosetale suggested reducing the card size to make the layout feel more balanced. I initially designed the cards to be relatively large to showcase the floral arrangements clearly. In response to this feedback, I added more spacing around the cards so they no longer fill the available screen width, creating a more balanced layout while keeping the images visible.
+
+2. Naa highlighted that the homepage has a clear visual hierarchy and consistent layout. However, she suggested improving the contrast of the white text on the light-green button and in the “Wedding Highlights” section to make it easier to read. She also pointed out that the address in the footer appeared closer to “Contact Us” than to the “Address” heading. 
+
+Based on this feedback, I adjusted the dark-mode design to improve text contrast and readability. The feedback also helped me to fix the spacing and grouping the footer information.
 
