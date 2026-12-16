@@ -901,8 +901,7 @@ th, td {
 
 .map-container iframe {
     width: 100%;
-    max-width: 700px;
-    height: 450px;
+    height: 100%;
     border: 0;
 }
 
